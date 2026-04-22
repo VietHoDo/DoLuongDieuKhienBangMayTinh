@@ -1,0 +1,47 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO.Ports;
+
+namespace bai3
+{
+    public partial class Form3 : Form
+    {
+        private SerialPort _serialPort;
+        public Form3()
+        {
+            InitializeComponent();
+            // wire up connect/disconnect buttons (designer may not have hooked them)
+            this.button1.Click += button1_Click; // Kết nối
+            this.button2.Click += button2_Click; // Ngắt kết nối
+            // initialize status
+            this.label2.Text = "Không kết nối";
+        }
+
+        private void groupBox6_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form3_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnThoat_Click(object sender, EventArgs e)
+        {
+            this.Close(); // Đóng Form hiện tại
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

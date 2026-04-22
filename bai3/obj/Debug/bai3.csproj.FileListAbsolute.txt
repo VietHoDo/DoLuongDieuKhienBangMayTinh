@@ -1,0 +1,12 @@
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\bin\Debug\bai3.exe.config
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\bin\Debug\bai3.exe
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\bin\Debug\bai3.pdb
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\obj\Debug\bai3.csproj.AssemblyReference.cache
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\obj\Debug\bai3.Form1.resources
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\obj\Debug\bai3.Form2.resources
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\obj\Debug\bai3.Form3.resources
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\obj\Debug\bai3.Properties.Resources.resources
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\obj\Debug\bai3.csproj.GenerateResource.cache
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\obj\Debug\bai3.csproj.CoreCompileInputs.cache
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\obj\Debug\bai3.exe
+D:\Kì 2_Năm 3\DoLuongDieuKhienBangMayTinh\GiaoDienDoLuong\bai3\bai3\obj\Debug\bai3.pdb
